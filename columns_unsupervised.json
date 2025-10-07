@@ -1,0 +1,18 @@
+{
+  "tipo": "nao_supervisionado",
+  "modelo": "KMeans",
+  "n_clusters": 3,
+  "metrics": {
+    "silhouette": 0.16999157643534296,
+    "calinski_harabasz": 1209.7868067313293,
+    "davies_bouldin": 1.6765785633367924
+  },
+  "categorical_columns": [
+    "descricao_modus_operandi",
+    "arma_utilizada"
+  ],
+  "numeric_columns": [
+    "quantidade_vitimas",
+    "quantidade_suspeitos"
+  ]
+}

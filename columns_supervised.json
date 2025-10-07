@@ -1,0 +1,29 @@
+{
+  "tipo": "supervisionado",
+  "modelo": "LinearRegression",
+  "num_features": [
+    "ano",
+    "mes"
+  ],
+  "categorical_columns": [
+    "bairro_Boa Viagem",
+    "bairro_Casa Forte",
+    "bairro_Espinheiro",
+    "bairro_Graças",
+    "bairro_Imbiribeira",
+    "bairro_Pina",
+    "bairro_Santo Amaro",
+    "bairro_Tamarineira",
+    "bairro_Torre",
+    "tipo_crime_Estelionato",
+    "tipo_crime_Estupro",
+    "tipo_crime_Furto",
+    "tipo_crime_Homicídio",
+    "tipo_crime_Latrocínio",
+    "tipo_crime_Roubo",
+    "tipo_crime_Sequestro",
+    "tipo_crime_Tráfico de Drogas",
+    "tipo_crime_Violência Doméstica"
+  ],
+  "target_name": "quantidade_crimes"
+}
